@@ -1,0 +1,7 @@
+{
+    "IRON_POWER_LIGHTNING_REFLEX_POWER.title":"闪电神经",
+    "IRON_POWER_LIGHTNING_REFLEX_POWER.description":"当你受到攻击时，结束敌人回合，然后失去[blue]{SelfDamage}[/blue]点生命。",
+    "IRON_POWER_LIGHTNING_REFLEX_POWER.smartdescription":"当你受到攻击时，结束敌人回合，然后失去[blue]{SelfDamage}[/blue]点生命。"
+
+
+}

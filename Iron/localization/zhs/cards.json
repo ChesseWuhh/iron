@@ -1,0 +1,4 @@
+{
+    "IRON_CARD_LIGHTNING_REFLEX.title":"闪电神经",
+    "IRON_CARD_LIGHTNING_REFLEX.description":"当你受到攻击时，结束敌人回合，然后失去{SelfDamage:diff()}点生命。"
+}
